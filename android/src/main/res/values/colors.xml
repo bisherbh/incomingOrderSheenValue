@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App theme colors -->
+    <color name="accept">#10B981</color>
+    <color name="accept_ripple">#34D399</color>
+    <color name="decline">#E20613</color>
+    <color name="decline_ripple">#F43F5E</color>
+
+    <color name="action_text">#FFFFFF</color>
+    <color name="ripple_main_color">#80ffffff</color>
+    
+    <!-- Modern design colors -->
+    <color name="background_overlay">#E0000000</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0E0E0</color>
+    <color name="button_shadow">#40000000</color>
+</resources>
